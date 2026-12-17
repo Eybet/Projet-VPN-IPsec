@@ -1,0 +1,5 @@
+*.iso
+*.vdi
+*.ova
+# Ne jamais publier la PSK ni un config.xml non nettoyé
+configs/*.xml
