@@ -18,11 +18,11 @@ Créer la maquette réseau dans VirtualBox : un réseau host-only pour l'adminis
 
 ## Captures
 
-- `captures/01-hostonly.png` : réseau host-only, DHCP désactivé
-- `captures/02-pfa-creation-vm.png` : création de la VM PFA (type BSD/FreeBSD, ISO pfSense)
-- `captures/02-pfa-carte1-nat.png`, `02-pfa-carte2-hostonly.png`, `02-pfa-carte3-tunnel.png`, `02-pfa-carte4-lanA.png` : les 4 cartes réseau de PFA
-- `captures/02-pfb-carte3-tunnel.png`, `02-pfb-carte4-lanB.png` : cartes réseau de PFB (carte 1 NAT et carte 2 host-only identiques à PFA)
-- `captures/00-vms-creees.png` : les 4 VMs (PFA, PFB, PC1, PC2) créées dans le gestionnaire VirtualBox
+- `captures/phase1-machines-reseau/01-hostonly.png` : réseau host-only, DHCP désactivé
+- `captures/phase1-machines-reseau/02-pfa-creation-vm.png` : création de la VM PFA (type BSD/FreeBSD, ISO pfSense)
+- `captures/phase1-machines-reseau/02-pfa-carte1-nat.png`, `02-pfa-carte2-hostonly.png`, `02-pfa-carte3-tunnel.png`, `02-pfa-carte4-lanA.png` : les 4 cartes réseau de PFA
+- `captures/phase1-machines-reseau/02-pfb-carte3-tunnel.png`, `02-pfb-carte4-lanB.png` : cartes réseau de PFB (carte 1 NAT et carte 2 host-only identiques à PFA)
+- `captures/phase1-machines-reseau/00-vms-creees.png` : les 4 VMs (PFA, PFB, PC1, PC2) créées dans le gestionnaire VirtualBox
 
 ## Problèmes rencontrés et solutions
 
