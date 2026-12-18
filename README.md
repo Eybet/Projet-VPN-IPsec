@@ -13,33 +13,34 @@ PC1 (172.16.1.10) -- LAN_A -- [PFA 172.16.1.1 | 192.2.0.1] ==== tunnel IPsec ===
 
 ## Plan d'adressage
 
-| Machine | Carte VirtualBox | Réseau | IP |
-|---|---|---|---|
-| PFA | 1 NAT (em0, WAN) | NAT | DHCP |
-| PFA | 2 Host-only (em1, LAN) | administration | 192.168.56.11/24 |
-| PFA | 3 Interne PFA_PFB (em2, TUNNEL) | tunnel | 192.2.0.1/24 |
-| PFA | 4 Interne LAN_A (em3) | LAN A | 172.16.1.1/24 |
-| PFB | 1 NAT (em0, WAN) | NAT | DHCP |
-| PFB | 2 Host-only (em1, LAN) | administration | 192.168.56.12/24 |
-| PFB | 3 Interne PFA_PFB (em2, TUNNEL) | tunnel | 192.2.0.2/24 |
-| PFB | 4 Interne LAN_B (em3) | LAN B | 172.16.2.1/24 |
-| PC1 | 1 Interne LAN_A | LAN A | 172.16.1.10/24, passerelle 172.16.1.1 |
-| PC1 | 2 Host-only | administration | 192.168.56.21/24 |
-| PC2 | 1 Interne LAN_B | LAN B | 172.16.2.10/24, passerelle 172.16.2.1 |
-| PC2 | 2 Host-only | administration | 192.168.56.22/24 |
+<table>
+<tr><th>Machine</th><th>Carte VirtualBox</th><th>Réseau</th><th>IP</th></tr>
+<tr><td rowspan="4">PFA</td><td>1 NAT (em0, WAN)</td><td>NAT</td><td>DHCP</td></tr>
+<tr><td>2 Host-only (em1, LAN)</td><td>administration</td><td>192.168.56.11/24</td></tr>
+<tr><td>3 Interne PFA_PFB (em2, TUNNEL)</td><td>tunnel</td><td>192.2.0.1/24</td></tr>
+<tr><td>4 Interne LAN_A (em3)</td><td>LAN A</td><td>172.16.1.1/24</td></tr>
+<tr><td rowspan="4">PFB</td><td>1 NAT (em0, WAN)</td><td>NAT</td><td>DHCP</td></tr>
+<tr><td>2 Host-only (em1, LAN)</td><td>administration</td><td>192.168.56.12/24</td></tr>
+<tr><td>3 Interne PFA_PFB (em2, TUNNEL)</td><td>tunnel</td><td>192.2.0.2/24</td></tr>
+<tr><td>4 Interne LAN_B (em3)</td><td>LAN B</td><td>172.16.2.1/24</td></tr>
+<tr><td rowspan="2">PC1</td><td>1 Interne LAN_A</td><td>LAN A</td><td>172.16.1.10/24, passerelle 172.16.1.1</td></tr>
+<tr><td>2 Host-only</td><td>administration</td><td>192.168.56.21/24</td></tr>
+<tr><td rowspan="2">PC2</td><td>1 Interne LAN_B</td><td>LAN B</td><td>172.16.2.10/24, passerelle 172.16.2.1</td></tr>
+<tr><td>2 Host-only</td><td>administration</td><td>192.168.56.22/24</td></tr>
+</table>
 
 ## Versions des systèmes et logiciels
 
 | Élément | Version |
 |---|---|
-| Hyperviseur | VirtualBox (à compléter) |
+| Hyperviseur | VirtualBox (à compléter, voir Aide > À propos) |
 | Pare-feux | pfSense CE 2.6.0-RELEASE amd64 |
-| PC1, PC2 | Debian 12 (à compléter), sans interface graphique |
+| PC1, PC2 | Debian 13.8, sans interface graphique |
 | Outils de test | tcpdump, iperf3, nmap, netcat, curl (versions à compléter) |
 
 ## Avancement
 
-- [ ] Phase 1 : machines virtuelles et réseau
+- [x] Phase 1 : machines virtuelles et réseau
 - [ ] Phase 2 : configuration pfSense et PCs
 - [ ] Phase 3 : ping PC1 vers PC2 sans VPN
 - [ ] Phase 4 : théorie SAD, SPD, choix IKE
