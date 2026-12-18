@@ -45,7 +45,7 @@ PC1 (172.16.1.10) -- LAN_A -- [PFA 172.16.1.1 | 192.2.0.1] ==== tunnel IPsec ===
 - [x] Phase 3 : ping PC1 vers PC2 sans VPN
 - [ ] Phase 4 : théorie SAD, SPD, choix IKE
 - [x] Phase 5 : tunnel IPsec et règles de pare-feu
-- [ ] Phase 6 : SAD et tests de validation
+- [x] Phase 6 : SAD et tests de validation
 - [ ] Phase 7 : vidéo et PDF final
 
 ## Documentation
